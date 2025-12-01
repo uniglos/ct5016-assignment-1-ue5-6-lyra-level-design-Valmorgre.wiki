@@ -5,3 +5,4 @@ One of the ways I thought I could increase the amount of verticality in my plan 
 <img width="988" height="672" alt="image" src="https://github.com/user-attachments/assets/df9d37bd-8664-4ad6-b50f-1a9463d6b134" />
 
 
+<img width="1594" height="800" alt="image" src="https://github.com/user-attachments/assets/570ccebb-b9aa-46b5-964b-a17a12032446" />
