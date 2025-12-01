@@ -1,6 +1,6 @@
 When coming up with map ideas, I knew that I wanted to create a map based on the wild west so I thought about the different types of areas that would fit within a space like that. I had ideas for zones based on train stations, oil rigs, etc. But the three zones I decided on were a saloon town, a dam and a water tower. After picking the theme to work on, I thought about how I could create a node map around it. I knew that shape wise I wanted it to be an asymmetrical triangle and that I wanted lots of opportunity for verticality. Despite this I decided to still mess around with other ideas for shapes before settling down, so I experimented with a couple of ideas.
 
-<img width="1963" height="1247" alt="image" src="https://github.com/user-attachments/assets/f2197e21-3c9f-45b1-bee4-53dbfe369f2f" />
+<img width="1663" height="1247" alt="image" src="https://github.com/user-attachments/assets/f2197e21-3c9f-45b1-bee4-53dbfe369f2f" />
 
 
 Ultimately I chose to do a similar one to the third version that I made and developed it further. One of the ways I thought I could increase the amount of verticality in my plan as well as add extra areas for players to explore was to go onto both sides of the extremes so in my node map I used dotted lines to show when the player would be able to go through underground tunnels. I also designed high pieces of verticality by including sniper points and the dam as well as the water tower would be higher zones by themselves anyway. Unfortunately, I lost my final version of the node map so I can only show this one, which is missing my spawn zones - which I wanted to be close to the control points and team divided so that it was easier to defend and own a piece to inspire players to catch the other two points - and my other sniper point which would be near to the saloon.
@@ -10,3 +10,17 @@ Ultimately I chose to do a similar one to the third version that I made and deve
 Happy with my node map, I then searched for images to create my mood board so that I could have a better idea of what I was building and have references to work off of. 
 
 <img width="1594" height="800" alt="image" src="https://github.com/user-attachments/assets/570ccebb-b9aa-46b5-964b-a17a12032446" />
+
+I noticed a lot from my town reference imagery, for starters, when it came to the saloons, they tended to be two stories tall, with platforms at the first floor that would either be eaves or walkways attached to outside stairs. They also had large signs that were built upon the top of the building, large swinging doors at the main entrance and pillars to keep the above eaves standing. The towns themselves would be built following a singular road that ran through, with the buildings following on either side before hitting a final building at the very end of the street. Other buildings that I noticed were drugstores/doctors, churches, jails, stores, and more. These were mixed alongside normal houses and would be great to use in my game as areas to hide loot and other things.
+
+<img width="1559" height="982" alt="image" src="https://github.com/user-attachments/assets/56d47237-315c-44fe-99fc-6762e44ff986" />
+
+i THEN LOOKED AT DAMS
+
+<img width="1405" height="1029" alt="image" src="https://github.com/user-attachments/assets/ca24872d-64c4-4892-b48b-1e0eae9b483e" />
+
+then at water towers
+
+<img width="1561" height="989" alt="image" src="https://github.com/user-attachments/assets/bdf5beb8-40f6-4c4c-a3ae-35274c064857" />
+
+Looked at canyons
