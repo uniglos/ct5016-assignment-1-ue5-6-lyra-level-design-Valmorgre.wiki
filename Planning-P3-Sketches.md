@@ -1,6 +1,6 @@
 Moving onto making some simple sketches for the level, The first one I did was the town.
 
-<img width="1663" height="1247" alt="image" src="https://github.com/user-attachments/assets/88a9a601-e1dd-4554-88aa-968daa040454" />
+<img width="830" height="1247" alt="image" src="https://github.com/user-attachments/assets/88a9a601-e1dd-4554-88aa-968daa040454" />
 
 The saloon I wanted to be the last building at the end of the town, with multiple entrances - the front large doors, the back entrance and through the upstairs. I wanted different reasons for the entrances and methods for getting in and defending the point. When making the area, one of the things I really tried to think about was about cover vs line of sight as well as the benefits of holding that point. The bottom floor windows have the most cover to defend with but the least line of sight, however it also allows you to stay in the building in case someone sneaks through the back entrance. The second floor balcony gives you far more line of sight, allowing you to see over some of the cover across the road, however it has limited cover and can be snuck up on easier.
 
