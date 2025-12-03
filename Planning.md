@@ -15,7 +15,7 @@ I noticed a lot from my town reference imagery, for starters, when it came to th
 
 <img width="1559" height="982" alt="image" src="https://github.com/user-attachments/assets/56d47237-315c-44fe-99fc-6762e44ff986" />
 
-i THEN LOOKED AT DAMS
+Then I made a mood board for the dam, from here I saw that most of the dams were concave, bending inwards which I learned was an intentional design choice as it would force the natural walls of the canyons and river walls to become natural walls against the water pressure and reduce the amount of pressure on the dam. I also noticed that the dams had buildings that would reach out into the water, which gives me ideas for my own level, they also 
 
 <img width="1405" height="1029" alt="image" src="https://github.com/user-attachments/assets/ca24872d-64c4-4892-b48b-1e0eae9b483e" />
 
