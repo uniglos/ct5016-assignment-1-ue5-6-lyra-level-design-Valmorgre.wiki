@@ -14,3 +14,4 @@ The control point itself is on a platform over the water that has large windowed
 
 <img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/8fd71d61-9729-4663-b784-86c928c11c6c" />
 
+for the last area, I wanted the water tower to stand in the middle probably surrounded by a small lake. it would itself be high ground, with players also able to hold beneath the watr tower, using its legs and
