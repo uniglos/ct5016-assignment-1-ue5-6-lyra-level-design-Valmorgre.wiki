@@ -19,8 +19,8 @@ Then I made a mood board for the dam, from here I saw that most of the dams were
 
 <img width="1405" height="1029" alt="image" src="https://github.com/user-attachments/assets/ca24872d-64c4-4892-b48b-1e0eae9b483e" />
 
-Though varying in size and width, most of the water towers I saw followed the same shape, with a barrel like body atop a thin tower structure that relied on supports to stay standing, the roof of the tower would be cone like and
+Though varying in size and width, most of the water towers I saw followed the same shape, with a barrel like body atop a thin tower structure that relied on supports to stay standing, the roof of the tower would be cone-like and there would be a ladder to get up to the top. Most of them also had a rail that would wrap around the walkable area at the top of the tower, in my plan I would like to take the rail but make it larger so that player may use it as cover.
 
 <img width="1561" height="989" alt="image" src="https://github.com/user-attachments/assets/bdf5beb8-40f6-4c4c-a3ae-35274c064857" />
 
-Looked at canyons
+Lastly I also wanted to get an overview of the kind of colours, layout and shapes that would be in this kind of environment, so I thought about the area I wanted to make and thought about doing an oasis town or a plain desert, but I settled on a canyon town. Looking at canyons, especially the grand canyon, I found that the rock was a beautiful array of so many colours, mostly reds, oranges and browns, and you could see hundreds of layers in the rock from the erosion. the canyons were huge and very steep, unlike other mountains that slope, these are almost like huge cuts in the earth and there's just a line where it falls off.
