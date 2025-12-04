@@ -12,3 +12,9 @@ Saloon where the control zone A is. Three exits. No internal decoration. Stairs 
 ## Church
 
 Church with tower. Internal decoration. One entrance in front. One to tower. Jump pad to get to tower. Rifle on roof.
+
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/ccf379dc-b30b-47de-97ea-0957814c13ea" />
+
+## Houses
+
+Three houses as cover for route C
