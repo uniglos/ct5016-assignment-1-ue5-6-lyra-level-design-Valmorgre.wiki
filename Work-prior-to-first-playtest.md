@@ -4,3 +4,11 @@
 ## Saloon
 
 Saloon where the control zone A is. Three exits. No internal decoration. Stairs that lead up to second floor. Shotgun pickup.
+
+<img width="2733" height="1212" alt="image" src="https://github.com/user-attachments/assets/6da318af-a892-4caf-b0d8-ae21b3c5042d" />
+<img width="2734" height="1213" alt="image" src="https://github.com/user-attachments/assets/7fa72e6c-496a-44ac-94a1-b4bd60d8a310" />
+<img width="2731" height="1212" alt="image" src="https://github.com/user-attachments/assets/f7bdd218-81f9-4a0d-8178-738d276defa0" />
+
+## Church
+
+Church with tower. Internal decoration. One entrance in front. One to tower
