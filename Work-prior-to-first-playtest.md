@@ -57,4 +57,15 @@ Through alley or doctors office. Behind the houses. Broken wagon to keep players
 <img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/4de3478f-20dd-4443-aec7-03369a29fca8" />
 <img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/c951e435-cd3f-454b-8075-ffec68ce9f2d" />
 
+## Cover in main road
+
+Multiple boxes. Carriages turned over. Providing cover to players pushing on objective A. Placed purposefully to fit the custom dash.
+
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/2082d6c2-8c83-4a2f-85ee-2cfb7cb65140" />
+
+## Dash alterations
+
+Dash speed decreased. Dash cooldown increased substantially. Dash time increased. Disabled vertical thrust.
+
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/b5fb3d1d-6268-4e16-8028-50775dc05eb7" />
 
