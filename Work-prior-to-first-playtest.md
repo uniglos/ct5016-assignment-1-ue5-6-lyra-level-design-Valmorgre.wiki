@@ -40,6 +40,14 @@ Shotgun. No internal decoration.
 <img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/cc6470e0-a621-48c9-8bc1-eff1f3f65879" />
 <img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/d81b1e92-cfc4-47de-b50c-204b4d340035" />
 
+## Route B
+
+Through side alley. Behind church. Through graveyard. Graves in graveyard are tall enough to just provide full cover when crouching.
+
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/be997729-a7db-4e41-adb3-1634a7b0fddd" />
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/e4023f51-cce5-47b5-a59a-7dd1f92b699f" />
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/89cce3b4-ec8f-4112-b787-1a146702cccf" />
+
 ## Route C
 
 Through alley or doctors office. Behind the houses. Broken wagon to keep players from going through the main entrance from route C. Also works as extra cover.
@@ -49,10 +57,4 @@ Through alley or doctors office. Behind the houses. Broken wagon to keep players
 <img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/4de3478f-20dd-4443-aec7-03369a29fca8" />
 <img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/c951e435-cd3f-454b-8075-ffec68ce9f2d" />
 
-## Route B
 
-Through side alley. Behind church. Through graveyard. Graves in graveyard are tall enough to just provide full cover when crouching.
-
-<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/be997729-a7db-4e41-adb3-1634a7b0fddd" />
-<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/e4023f51-cce5-47b5-a59a-7dd1f92b699f" />
-<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/89cce3b4-ec8f-4112-b787-1a146702cccf" />
