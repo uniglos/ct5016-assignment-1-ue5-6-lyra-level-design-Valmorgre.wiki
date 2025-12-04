@@ -18,3 +18,10 @@ Church with tower. Internal decoration. One entrance in front. One to tower. Jum
 ## Houses
 
 Three houses as cover for route C
+
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/9f1692d3-391e-427d-a108-308db422ffa2" />
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/2bdb6381-b960-4a63-934d-1847ca53360a" />
+
+## Store
+
+Internal decorations. Rifle 
