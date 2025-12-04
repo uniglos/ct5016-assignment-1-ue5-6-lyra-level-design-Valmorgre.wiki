@@ -25,3 +25,17 @@ Three houses as cover for route C
 ## Store
 
 Internal decorations. Rifle 
+
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/a82cd926-6a7e-4011-85c7-d5ff11047f0e" />
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/5290fba5-5301-4105-9f70-228802696336" />
+
+## Route C
+
+Starts from hill with construction. Leads over roof.
+
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/cc6470e0-a621-48c9-8bc1-eff1f3f65879" />
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/d81b1e92-cfc4-47de-b50c-204b4d340035" />
+
+## Doctors office
+
+Shotgun. No internal decoration.
