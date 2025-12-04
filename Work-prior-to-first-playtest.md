@@ -29,7 +29,7 @@ Internal decorations. Rifle
 <img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/a82cd926-6a7e-4011-85c7-d5ff11047f0e" />
 <img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/5290fba5-5301-4105-9f70-228802696336" />
 
-## Route C
+## Route to church tower
 
 Starts from hill with construction. Leads over roof.
 
@@ -39,3 +39,12 @@ Starts from hill with construction. Leads over roof.
 ## Doctors office
 
 Shotgun. No internal decoration.
+
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/9b41ad40-82d7-41a5-9079-51ac916d77eb" />
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/d8e6fe1b-3be3-45a4-902c-8c99a1e021ce" />
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/4de3478f-20dd-4443-aec7-03369a29fca8" />
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/c951e435-cd3f-454b-8075-ffec68ce9f2d" />
+
+## Route C
+
+Through alley or doctors office. Behind the houses. 
