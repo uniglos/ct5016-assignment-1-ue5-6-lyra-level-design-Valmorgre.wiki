@@ -69,3 +69,40 @@ Dash speed decreased. Dash cooldown increased substantially. Dash time increased
 
 <img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/b5fb3d1d-6268-4e16-8028-50775dc05eb7" />
 
+## Pistol alterations
+
+Bullets reduced to 6 before needing to reload. Damage increased. Rate of fire decreased. Accuracy increased.
+
+## Rifle alterations
+
+Bullets reduced to 12 before needing to reload. Damage increased heavily. Rate of fire decreased heavily. Accuracy increased. Headshot damage increased. Damage drop off distance increased.
+
+## Shotgun alterations
+
+Bullets reduced to 2 before needing to reload. Damage reduced. Rate of fire decreased. Accuracy decreased. Number of pellets fired in one shot increased.
+
+## Terrain around town
+
+Terrain altered around town to create natural map boundary and create danger to players who get too close.
+
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/02555181-eee3-4044-b55c-70f9a0d96d30" />
+
+## Control point C
+
+Terrain built up for control point C. Sniper tower and water tower position stand ins placed. No way to get up so far.
+
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/01453322-9cc7-42b2-8ede-d80e1e253a33" />
+
+## Mountain pass
+
+Terrain for mountain built. No way to get up yet. Platform built for players to walk on later.
+
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/1787b479-4454-41eb-aa4f-1f7a9d398427" />
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/974c59ae-b2fc-4bd4-b602-d46eee5f612a" />
+
+## Control point B
+
+Terrain built for area. Rough block-out has been built. No water. Tunnel not connected. Jump pad to get up built.
+
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/4d72f404-ab74-4a9a-9a60-2232244f1990" />
+<img width="950" height="550" alt="image" src="https://github.com/user-attachments/assets/6b53a750-4318-4607-93eb-644ccbf9107d" />
